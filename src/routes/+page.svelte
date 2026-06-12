@@ -12,11 +12,9 @@
     let page = $derived(data.page);
     let params = $derived(data.params);
     let limit = $derived(data.limit);
-    // eslint-disable-next-line svelte/prefer-writable-derived
-    let items = $state(data.items);
-
-    $effect(() => {
-        items = data.items;
+    let items = $derived.by(() => {
+        let val = $state(data.items);
+        return val;
     });
 
     let group = $state(false);

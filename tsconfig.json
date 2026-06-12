@@ -10,6 +10,7 @@
         "sourceMap": true,
         "noUnusedLocals": true,
         "strict": true,
+        "types": [],
         "moduleResolution": "bundler"
     }
     // Path aliases are handled by https://svelte.dev/docs/kit/configuration#alias

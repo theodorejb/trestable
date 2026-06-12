@@ -1,12 +1,4 @@
-// See https://kit.svelte.dev/docs/types#app
-// for information about these interfaces
-declare global {
-    namespace App {
-        // interface Error {}
-        // interface Locals {}
-        // interface PageData {}
-        // interface Platform {}
-    }
-}
+// See https://svelte.dev/docs/svelte/typescript#Enhancing-built-in-DOM-types
+declare module "svelte/elements" {}
 
-export {};
+export {}; // ensure this is not an ambient module, else types will be overridden instead of augmented
